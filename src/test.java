@@ -5,7 +5,7 @@ public class test {
         if (Calculator.add(3, 2) != 5) {
             throw new RuntimeException("Test Failed");
         }
-
+        if (Calculator.subtract(5, 2) != 3) { throw new RuntimeException("Test Failed"); }
         System.out.println("All tests passed!");
         System.out.println("great job!");
     }
